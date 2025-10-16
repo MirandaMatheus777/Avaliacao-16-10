@@ -1,0 +1,218 @@
+/* estilo.css */
+
+/* Estilos gerais - Aplicados a todos os tamanhos */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Estrutura base */
+header, main, footer {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+/* Estilos comuns dos elementos */
+#logo_redondo, .foto {
+    background-color: lightblue;
+    border-radius: 50%;
+    border: 1px solid #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-weight: bold;
+}
+
+/* Texto dentro dos elementos redondos */
+#logo_redondo::before {
+    content: "Logo\nRedondo";
+    white-space: pre-line;
+}
+
+.foto::before {
+    content: "Foto";
+}
+
+/* Elementos quadrados */
+#logo, #menu, #copy, #localizacao {
+    background-color: lightblue;
+    border: 1px solid #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-weight: bold;
+}
+
+/* Conteúdo dos elementos quadrados */
+#logo::before {
+    content: "Nome da empresa";
+}
+
+#menu::before {
+    content: "Menu";
+}
+
+#copy::before {
+    content: "Copyright";
+}
+
+#localizacao::before {
+    content: "informações";
+}
+
+/*  Breakpoint > 1200px */
+@media screen and (min-width: 1201px) {
+    body {
+        background-color: white;
+    }
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #logo_redondo {
+        width: 100px;
+        height: 100px;
+        background-color: lightblue;
+    }
+
+    #logo, #menu {
+        width: 200px;
+        height: 100px;
+        background-color: lightblue;
+    }
+
+    main {
+        flex-direction: row;
+        justify-content: space-around;
+        flex-wrap: nowrap;
+        padding: 20px 0;
+    }
+
+    .foto {
+        width: 120px;
+        height: 120px;
+        background-color: lightblue;
+    }
+
+    footer {
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 20px 0;
+    }
+
+    #copy, #localizacao {
+        width: 250px;
+        height: 70px;
+        background-color: lightblue;
+    }
+}
+
+/*  Breakpoint entre 651px e 1200px  */
+@media screen and (min-width: 651px) and (max-width: 1200px) {
+    body {
+        background-color: green;
+    }
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #logo_redondo {
+        width: 120px;
+        height: 120px;
+        background-color: lightblue;
+    }
+
+    #menu {
+        width: 200px;
+        height: 100px;
+        background-color: lightblue;
+    }
+
+    main {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .foto {
+        width: 120px;
+        height: 120px;
+        background-color: lightblue;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    #copy, #localizacao {
+        width: 100%;
+        height: 70px;
+        background-color: lightblue;
+    }
+}
+
+/* ======= Breakpoint <= 650px ======= */
+@media screen and (max-width: 650px) {
+    body {
+        background-color: red;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    #logo_redondo {
+        display: none;
+    }
+
+    #logo {
+        width: 90%;
+        height: 70px;
+        background-color: lightblue;
+        order: 1;
+        margin-bottom: 10px;
+    }
+
+    main {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 10px 0;
+    }
+
+    .foto {
+        width: 120px;
+        height: 120px;
+        background-color: lightblue;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    #copy, #localizacao {
+        width: 90%;
+        height: 50px;
+        background-color: lightblue;
+    }
+}
